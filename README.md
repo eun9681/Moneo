@@ -1,17 +1,16 @@
-# moneo
+# MONEO
 
-A new Flutter project.
+MONEO는 수입과 지출을 기록하고 예산을 관리하는 Flutter 안드로이드 가계부 앱입니다. 회원가입 없이 바로 사용할 수 있으며, 기록은 앱을 실행한 기기에 저장됩니다.
 
-## Getting Started
+## 주요 기능
 
-This project is a starting point for a Flutter application.
+- 홈 — 이번 달 수입·지출과 예산을 확인하고, 주간 달력에서 날짜별 지출을 볼 수 있습니다.
+- 분석 — 카테고리별 지출 비율과 최근 6개월의 지출 추이를 확인할 수 있습니다.
+- 가계부 — 수입과 지출을 등록·수정·삭제하고, 월이나 카테고리별로 내역을 찾아볼 수 있습니다.
+- 마이 — 월 총예산과 카테고리별 예산을 설정하고, 정기적으로 나가는 고정지출을 관리할 수 있습니다.
 
-A few resources to get you started if this is your first Flutter project:
+## 기술 스택
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter, Dart
+- Android
+- `shared_preferences`를 사용한 기기 내 데이터 저장
